@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI 重塑办公场景</title>
+    <meta
+      name="description"
+      content="面向企业管理者与 AI 负责人，系统解析 AI 如何从辅助工具演进为数字员工集群，并给出办公场景立项路径。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero" id="top">
+        <nav class="topbar">
+          <a class="brand" href="#top">AI Office Thesis</a>
+          <div class="topbar-links">
+            <a href="#thesis">核心判断</a>
+            <a href="#framework">战略框架</a>
+            <a href="#tech">技术架构</a>
+            <a href="#scenarios">场景拆解</a>
+          </div>
+        </nav>
+
+        <div class="hero-grid">
+          <div class="hero-copy" style="grid-column: 1 / -1;">
+            <p class="eyebrow">专题研究 / 政企落地版</p>
+            <h1>AI 重塑政企办公场景</h1>
+            <p class="lead">
+              从工具试用，转向数字员工集群。
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#framework">进入战略框架</a>
+              <a class="button button-secondary" href="#scenarios">查看场景拆解</a>
+            </div>
+
+            <div class="signal-row compact">
+              <article>
+                <span>01</span>
+                <strong>工具采购</strong>
+                <p>升级为岗位级 AI 生产体系。</p>
+              </article>
+              <article>
+                <span>02</span>
+                <strong>模型竞争</strong>
+                <p>转向流程编排与数据壁垒。</p>
+              </article>
+              <article>
+                <span>03</span>
+                <strong>单点试用</strong>
+                <p>转向场景化连续立项。</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="section section-thesis" id="thesis">
+          <div class="section-heading">
+            <p class="eyebrow">核心判断</p>
+            <h2>战略破局</h2>
+          </div>
+
+          <!-- 核心矛盾可视化 -->
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; margin-bottom: 40px;">
+            <div style="padding: 32px; background: linear-gradient(135deg, var(--accent-soft), rgba(209, 140, 84, 0.1)); border-radius: var(--radius-lg);">
+              <div style="font-size: 3rem; margin-bottom: 16px; color: var(--accent);"><i class="fa-solid fa-circle-xmark"></i></div>
+              <h3 style="margin-bottom: 12px;">传统方案痛点</h3>
+              <div style="display: grid; gap: 12px;">
+                <div style="display: flex; align-items: flex-start; gap: 12px; padding: 10px; background: rgba(255,255,255,0.4); border-radius: 8px;">
+                  <i class="fa-solid fa-broken-link" style="color: var(--accent); margin-top: 3px;"></i>
+                  <div>
+                    <strong>系统割裂，数据孤岛</strong>
+                    <p style="margin: 4px 0 0; font-size: 0.9rem; color: var(--muted);">OA、CRM、HRM、采购系统互不相通，数据流转依赖人工导出录入</p>
+                  </div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 12px; padding: 10px; background: rgba(255,255,255,0.4); border-radius: 8px;">
+                  <i class="fa-solid fa-clock" style="color: var(--accent); margin-top: 3px;"></i>
+                  <div>
+                    <strong>API打通审批周期长</strong>
+                    <p style="margin: 4px 0 0; font-size: 0.9rem; color: var(--muted);">跨部门系统对接需要多部门审批，平均周期3-6个月以上</p>
+                  </div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 12px; padding: 10px; background: rgba(255,255,255,0.4); border-radius: 8px;">
+                  <i class="fa-solid fa-robot" style="color: var(--accent); margin-top: 3px;"></i>
+                  <div>
+                    <strong>通用大模型无法落地</strong>
+                    <p style="margin: 4px 0 0; font-size: 0.9rem; color: var(--muted);">缺乏业务上下文和系统连接能力，只能解决简单通用问题</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="padding: 32px; background: linear-gradient(135deg, rgba(30, 106, 104, 0.1), rgba(47, 72, 88, 0.1)); border-radius: var(--radius-lg);">
+              <div style="font-size: 3rem; margin-bottom: 16px; color: var(--teal);"><i class="fa-solid fa-circle-check"></i></div>
+              <h3 style="margin-bottom: 12px;">我们的战略</h3>
+              <div style="display: grid; gap: 12px;">
+                <div style="display: flex; align-items: flex-start; gap: 12px; padding: 10px; background: rgba(255,255,255,0.4); border-radius: 8px;">
+                  <i class="fa-solid fa-cubes" style="color: var(--teal); margin-top: 3px;"></i>
+                  <div>
+                    <strong>底层引擎复用</strong>
+                    <p style="margin: 4px 0 0; font-size: 0.9rem; color: var(--muted);">提炼智慧评审、数智客服等成熟项目的工程化能力，形成标准化SaaS底座</p>
+                  </div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 12px; padding: 10px; background: rgba(255,255,255,0.4); border-radius: 8px;">
+                  <i class="fa-solid fa-plug" style="color: var(--teal); margin-top: 3px;"></i>
+                  <div>
+                    <strong>前端轻量化非侵入</strong>
+                    <p style="margin: 4px 0 0; font-size: 0.9rem; color: var(--muted);">浏览器插件+RPA技术，无需系统改造，最快1周完成场景落地</p>
+                  </div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 12px; padding: 10px; background: rgba(255,255,255,0.4); border-radius: 8px;">
+                  <i class="fa-solid fa-server" style="color: var(--teal); margin-top: 3px;"></i>
+                  <div>
+                    <strong>终局统一调度</strong>
+                    <p style="margin: 4px 0 0; font-size: 0.9rem; color: var(--muted);">基于真实业务数据沉淀，逐步演进为跨部门统一AI调度中枢</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <p class="eyebrow">落地路径</p>
+            <h2>两阶段演进路线图</h2>
+          </div>
+          <div style="position: relative; padding: 40px 0;">
+            <!-- 连接线 -->
+            <div style="position: absolute; left: 50%; top: 0; bottom: 0; width: 4px; background: var(--line); transform: translateX(-50%);"></div>
+
+            <div class="thesis-grid" style="grid-template-columns: 1fr 1fr; gap: 40px;">
+              <article class="thesis-card" style="position: relative;">
+                <div style="position: absolute; right: -52px; top: 50%; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); transform: translateY(-50%); z-index: 1;"></div>
+                <span>第一阶段</span>
+                <h3>渗透破局</h3>
+                <div style="margin-top: 12px; padding: 12px; background: var(--accent-soft); border-radius: var(--radius-md);">
+                  <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="font-size: 2rem; color: var(--accent);"><i class="fa-solid fa-puzzle-piece"></i></div>
+                    <div>
+                      <strong>非侵入式插件 + RPA 联动</strong>
+                      <p style="margin: 4px 0 0; font-size: 0.9rem; color: var(--muted);">低门槛潜入业务一线</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+              <article class="thesis-card" style="position: relative;">
+                <div style="position: absolute; left: -52px; top: 50%; width: 24px; height: 24px; border-radius: 50%; background: var(--teal); transform: translateY(-50%); z-index: 1;"></div>
+                <span>第二阶段</span>
+                <h3>生态闭环</h3>
+                <div style="margin-top: 12px; padding: 12px; background: rgba(30, 106, 104, 0.1); border-radius: var(--radius-md);">
+                  <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="font-size: 2rem; color: var(--teal);"><i class="fa-solid fa-infinity"></i></div>
+                    <div>
+                      <strong>统一 AI 办公调度中枢</strong>
+                      <p style="margin: 4px 0 0; font-size: 0.9rem; color: var(--muted);">企业级业务总线</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-dashboard">
+          <div class="section-heading">
+            <p class="eyebrow">数据视角</p>
+            <h2>立项看板</h2>
+          </div>
+          <div class="dashboard-grid">
+            <article class="dashboard-card">
+              <p class="mini-label">场景优先级</p>
+              <div class="bar-chart">
+                <div class="bar-row">
+                  <span>会议协同</span>
+                  <div><i class="grow-bar" style="width: 88%"></i></div>
+                  <strong>88</strong>
+                </div>
+                <div class="bar-row">
+                  <span>流程运营</span>
+                  <div><i class="grow-bar" style="width: 84%"></i></div>
+                  <strong>84</strong>
+                </div>
+                <div class="bar-row">
+                  <span>销售支持</span>
+                  <div><i class="grow-bar" style="width: 79%"></i></div>
+                  <strong>79</strong>
+                </div>
+                <div class="bar-row">
+                  <span>HR 管理</span>
+                  <div><i class="grow-bar" style="width: 76%"></i></div>
+                  <strong>76</strong>
+                </div>
+                <div class="bar-row">
+                  <span>写作研究</span>
+                  <div><i class="grow-bar" style="width: 71%"></i></div>
+                  <strong>71</strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="dashboard-card">
+              <p class="mini-label">价值分布</p>
+              <div class="donut-wrap">
+                <div class="donut-chart">
+                  <div class="donut-hole">
+                    <strong>ROI</strong>
+                    <span>首年价值</span>
+                  </div>
+                </div>
+                <div class="legend-list">
+                  <p><i class="legend-a"></i>效率提升 42%</p>
+                  <p><i class="legend-b"></i>质量一致性 24%</p>
+                  <p><i class="legend-c"></i>流程缩短 19%</p>
+                  <p><i class="legend-d"></i>知识沉淀 15%</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="dashboard-card">
+              <p class="mini-label">组织成熟度</p>
+              <div class="radar-grid">
+                <div class="radar-lines">
+                  <span class="ring ring-1"></span>
+                  <span class="ring ring-2"></span>
+                  <span class="ring ring-3"></span>
+                  <span class="axis axis-1"></span>
+                  <span class="axis axis-2"></span>
+                  <span class="axis axis-3"></span>
+                  <span class="axis axis-4"></span>
+                  <div class="radar-shape"></div>
+                </div>
+                <div class="radar-labels">
+                  <span>数据</span>
+                  <span>流程</span>
+                  <span>治理</span>
+                  <span>角色</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="data-table-card">
+            <p class="mini-label">场景立项矩阵</p>
+            <div class="mini-table">
+              <div class="mini-row mini-head">
+                <span>场景</span>
+                <span>频次</span>
+                <span>标准化</span>
+                <span>ROI</span>
+                <span>优先级</span>
+              </div>
+              <div class="mini-row">
+                <span>会议协同</span>
+                <span>A</span>
+                <span>A</span>
+                <span>88</span>
+                <span>P1</span>
+              </div>
+              <div class="mini-row">
+                <span>流程运营</span>
+                <span>A</span>
+                <span>A</span>
+                <span>84</span>
+                <span>P1</span>
+              </div>
+              <div class="mini-row">
+                <span>销售支持</span>
+                <span>A</span>
+                <span>B</span>
+                <span>79</span>
+                <span>P2</span>
+              </div>
+              <div class="mini-row">
+                <span>HR 管理</span>
+                <span>B</span>
+                <span>A</span>
+                <span>76</span>
+                <span>P2</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-framework" id="framework">
+          <div class="section-heading narrow">
+            <p class="eyebrow">战略框架</p>
+            <h2>三层框架</h2>
+          </div>
+
+          <div class="framework-board">
+            <article class="framework-column">
+              <p class="column-index">A</p>
+              <h3>任务层重构</h3>
+              <ul>
+                <li>把岗位拆解成可标准化、可判断、可回传的任务单元</li>
+                <li>识别高频重复、信息密集、对响应速度敏感的节点</li>
+                <li>明确哪些任务由 AI 执行，哪些任务必须保留人工裁决</li>
+              </ul>
+            </article>
+            <article class="framework-column">
+              <p class="column-index">B</p>
+              <h3>角色层重构</h3>
+              <ul>
+                <li>从“一个员工使用多个工具”转为“一个员工调度多个 AI 角色”</li>
+                <li>定义研究员、会议秘书、销售助理、HR 助理等数字岗位</li>
+                <li>建立数字员工的权限边界、上下游关系与交付标准</li>
+              </ul>
+            </article>
+            <article class="framework-column">
+              <p class="column-index">C</p>
+              <h3>系统层重构</h3>
+              <ul>
+                <li>连接知识库、业务系统、通讯系统与自动化平台</li>
+                <li>让 AI 输出可以回写 CRM、协同平台、工单系统与文档体系</li>
+                <li>通过观测、审计、评价体系持续优化效果与合规性</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="insight-strip">
+            <div>
+              <strong>立项建议 1</strong>
+              <p>优先跨系统、高频流程。</p>
+            </div>
+            <div>
+              <strong>立项建议 2</strong>
+              <p>先做工作流，再做入口。</p>
+            </div>
+            <div>
+              <strong>立项建议 3</strong>
+              <p>指标覆盖效率、质量、治理。</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-framework" id="tech">
+          <div class="section-heading narrow">
+            <p class="eyebrow">技术架构</p>
+            <h2>三层技术底座</h2>
+          </div>
+
+          <!-- 分层架构图 -->
+          <div style="display: grid; gap: 16px; max-width: 800px; margin: 0 auto;">
+            <!-- 顶层 -->
+            <div style="padding: 24px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: rgba(255, 255, 255, 0.6); text-align: center;">
+              <div style="display: flex; align-items: center; justify-content: center; gap: 16px;">
+                <div style="font-size: 3rem; color: var(--teal);"><i class="fa-solid fa-sitemap"></i></div>
+                <div>
+                  <h3 style="margin: 0;">统一调度中枢（总线）</h3>
+                  <p style="margin: 8px 0 0; color: var(--muted); font-size: 0.95rem;">连接所有系统与能力，统一调度</p>
+                </div>
+              </div>
+              <div style="margin-top: 16px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+                <span style="padding: 6px 12px; background: rgba(30, 106, 104, 0.1); color: var(--teal); border-radius: 999px; font-size: 0.8rem;">跨系统调度</span>
+                <span style="padding: 6px 12px; background: rgba(30, 106, 104, 0.1); color: var(--teal); border-radius: 999px; font-size: 0.8rem;">观测审计</span>
+                <span style="padding: 6px 12px; background: rgba(30, 106, 104, 0.1); color: var(--teal); border-radius: 999px; font-size: 0.8rem;">持续优化</span>
+              </div>
+            </div>
+
+            <!-- 箭头 -->
+            <div style="text-align: center; font-size: 2rem; color: var(--line);"><i class="fa-solid fa-chevron-down"></i></div>
+
+            <!-- 中间层 -->
+            <div style="padding: 24px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: rgba(255, 255, 255, 0.6); text-align: center;">
+              <div style="display: flex; align-items: center; justify-content: center; gap: 16px;">
+                <div style="font-size: 3rem; color: #d18c54;"><i class="fa-solid fa-brain"></i></div>
+                <div>
+                  <h3 style="margin: 0;">AI 引擎中台层（大脑）</h3>
+                  <p style="margin: 8px 0 0; color: var(--muted); font-size: 0.95rem;">三大核心引擎，提供智能能力</p>
+                </div>
+              </div>
+              <div style="margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;">
+                <div style="padding: 12px; background: var(--accent-soft); border-radius: var(--radius-md);">
+                  <strong style="color: var(--accent);">文档解析</strong>
+                  <p style="margin: 4px 0 0; font-size: 0.8rem; color: var(--muted);">准确率95%+</p>
+                </div>
+                <div style="padding: 12px; background: rgba(209, 140, 84, 0.1); border-radius: var(--radius-md);">
+                  <strong style="color: #d18c54;">私有域RAG</strong>
+                  <p style="margin: 4px 0 0; font-size: 0.8rem; color: var(--muted);">1.5s响应</p>
+                </div>
+                <div style="padding: 12px; background: rgba(30, 106, 104, 0.1); border-radius: var(--radius-md);">
+                  <strong style="color: var(--teal);">工作流调度</strong>
+                  <p style="margin: 4px 0 0; font-size: 0.8rem; color: var(--muted);">可视化编排</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 箭头 -->
+            <div style="text-align: center; font-size: 2rem; color: var(--line);"><i class="fa-solid fa-chevron-down"></i></div>
+
+            <!-- 底层 -->
+            <div style="padding: 24px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: rgba(255, 255, 255, 0.6); text-align: center;">
+              <div style="display: flex; align-items: center; justify-content: center; gap: 16px;">
+                <div style="font-size: 3rem; color: var(--accent);"><i class="fa-solid fa-hand-pointer"></i></div>
+                <div>
+                  <h3 style="margin: 0;">交互与执行层（触手）</h3>
+                  <p style="margin: 8px 0 0; color: var(--muted); font-size: 0.95rem;">突破系统壁垒，执行落地动作</p>
+                </div>
+              </div>
+              <div style="margin-top: 16px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+                <span style="padding: 6px 12px; background: rgba(182, 84, 46, 0.1); color: var(--accent); border-radius: 999px; font-size: 0.8rem;">RPA框架</span>
+                <span style="padding: 6px 12px; background: rgba(182, 84, 46, 0.1); color: var(--accent); border-radius: 999px; font-size: 0.8rem;">桌面悬浮窗</span>
+                <span style="padding: 6px 12px; background: rgba(182, 84, 46, 0.1); color: var(--accent); border-radius: 999px; font-size: 0.8rem;">浏览器插件</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-model">
+          <div class="section-heading narrow">
+            <p class="eyebrow">成熟度模型</p>
+            <h2>成熟度判断</h2>
+          </div>
+          <div class="maturity-table">
+            <div class="table-row table-head">
+              <span>维度</span>
+              <span>初级试用</span>
+              <span>流程升级</span>
+              <span>集群运营</span>
+            </div>
+            <div class="table-row">
+              <span>应用方式</span>
+              <span>员工自发使用</span>
+              <span>关键流程接入</span>
+              <span>岗位级统一编排</span>
+            </div>
+            <div class="table-row">
+              <span>数据连接</span>
+              <span>外部通用知识</span>
+              <span>部门知识库接入</span>
+              <span>跨系统实时回写</span>
+            </div>
+            <div class="table-row">
+              <span>价值衡量</span>
+              <span>主观感受提效</span>
+              <span>单流程 KPI 改善</span>
+              <span>岗位产能与组织效率重估</span>
+            </div>
+            <div class="table-row">
+              <span>组织治理</span>
+              <span>缺少统一规范</span>
+              <span>出现试点责任人</span>
+              <span>形成运营、审计、优化机制</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-scenarios" id="scenarios">
+          <div class="section-heading">
+            <p class="eyebrow">场景拆解</p>
+            <h2>四大高价值落地场景</h2>
+          </div>
+
+          <div class="scenario-layout">
+            <aside class="scenario-nav">
+              <a href="#scenario-audit">合规与审批</a>
+              <a href="#scenario-admin">行政服务</a>
+              <a href="#scenario-sales">销售支持</a>
+              <a href="#scenario-process">流程督办</a>
+            </aside>
+
+            <div class="scenario-stack">
+              <article class="scenario-card" id="scenario-audit" data-scenario>
+                <div class="scenario-meta">
+                  <span>01</span>
+                  <p>合规与审批</p>
+                </div>
+                <div class="scenario-content">
+                  <h3>聚焦法律合规、合同校验、发票资质审核等高频场景</h3>
+                  <div style="margin: 16px 0; padding: 16px; background: var(--accent-soft); border-radius: var(--radius-md);">
+                    <h4 style="margin: 0 0 8px; font-size: 1rem;">落地SOP</h4>
+                    <ol style="margin: 0; padding-left: 20px; color: var(--muted); line-height: 1.8;">
+                      <li>审批员在OA页面点击"AI审查"插件</li>
+                      <li>RPA自动后台下载附件，提取OA表单关键字段</li>
+                      <li>AI解析引擎将非标附件转化为结构化JSON，与规则库交叉比对</li>
+                      <li>插件自动高亮风险并生成审查意见，员工核对后RPA提交</li>
+                    </ol>
+                  </div>
+                  <div class="scenario-grid">
+                    <div>
+                      <strong>覆盖场景</strong>
+                      <p>法律合规审查、合同校验、发票核验、资质审核</p>
+                    </div>
+                    <div>
+                      <strong>技术底座</strong>
+                      <p>多模态解析引擎 + RPA</p>
+                    </div>
+                    <div>
+                      <strong>预期收益</strong>
+                      <p>初审耗时从40分钟降至3分钟，漏判率降80%</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="scenario-card" id="scenario-admin" data-scenario>
+                <div class="scenario-meta">
+                  <span>02</span>
+                  <p>综合行政与服务保障</p>
+                </div>
+                <div class="scenario-content">
+                  <h3>覆盖HR、IT、大堂问询、物业报修等全场景企业服务</h3>
+                  <div style="margin: 16px 0; padding: 16px; background: var(--accent-soft); border-radius: var(--radius-md);">
+                    <h4 style="margin: 0 0 8px; font-size: 1rem;">落地SOP</h4>
+                    <ol style="margin: 0; padding-left: 20px; color: var(--muted); line-height: 1.8;">
+                      <li>员工唤起桌面悬浮窗提问，支持语音/文字输入</li>
+                      <li>AI识别意图，提取关键实体（时间、事项、人名、位置）</li>
+                      <li>调度RPA静默查询对应系统，返回精准结果或执行操作</li>
+                      <li>提供"一键催办/报修/预约"等后续Action按钮</li>
+                    </ol>
+                  </div>
+                  <div class="scenario-grid">
+                    <div>
+                      <strong>覆盖场景</strong>
+                      <p>HR服务、IT支持、大堂问询、物业报修、行政预约</p>
+                    </div>
+                    <div>
+                      <strong>技术底座</strong>
+                      <p>图谱RAG + RPA意图执行 + 多模态交互</p>
+                    </div>
+                    <div>
+                      <strong>预期收益</strong>
+                      <p>咨询拦截率75%+，查询时间从10分钟缩至10秒</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="scenario-card" id="scenario-sales" data-scenario>
+                <div class="scenario-meta">
+                  <span>03</span>
+                  <p>一线销售与泛营销办公</p>
+                </div>
+                <div class="scenario-content">
+                  <h3>从手动填报，升级到"自动填单 + 反向赋能"的销售助手</h3>
+                  <div style="margin: 16px 0; padding: 16px; background: var(--accent-soft); border-radius: var(--radius-md);">
+                    <h4 style="margin: 0 0 8px; font-size: 1rem;">落地SOP</h4>
+                    <ol style="margin: 0; padding-left: 20px; color: var(--muted); line-height: 1.8;">
+                      <li>客户经理将拜访录音或聊天截图拖拽进AI客户端</li>
+                      <li>AI自动提取商机要素（预算、痛点、竞品使用情况）</li>
+                      <li>RPA自动打开CRM，新建跟进记录并填报标准字段</li>
+                      <li>工作流引擎自动生成下一次拜访的异议处理话术包</li>
+                    </ol>
+                  </div>
+                  <div class="scenario-grid">
+                    <div>
+                      <strong>核心痛点</strong>
+                      <p>CRM填报率极低，沟通记录无法转化为结构化商机</p>
+                    </div>
+                    <div>
+                      <strong>技术底座</strong>
+                      <p>多模态解析引擎 + 工作流调度</p>
+                    </div>
+                    <div>
+                      <strong>预期收益</strong>
+                      <p>日均减少1.5小时填报，线索转化率提升15%</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="scenario-card" id="scenario-process" data-scenario>
+                <div class="scenario-meta">
+                  <span>04</span>
+                  <p>流程运营与督办执行</p>
+                </div>
+                <div class="scenario-content">
+                  <h3>从人工跟踪催办，升级到"全流程自动监控 + 智能督办"的流程闭环</h3>
+                  <div style="margin: 16px 0; padding: 16px; background: var(--accent-soft); border-radius: var(--radius-md);">
+                    <h4 style="margin: 0 0 8px; font-size: 1rem;">落地SOP</h4>
+                    <ol style="margin: 0; padding-left: 20px; color: var(--muted); line-height: 1.8;">
+                      <li>配置需要监控的跨系统流程（采购、审批、项目等）</li>
+                      <li>RPA自动定期抓取各系统流程节点状态，统一汇总</li>
+                      <li>AI识别异常节点（超时、卡壳、风险），自动触发催办通知</li>
+                      <li>生成流程效率报表，识别瓶颈环节，持续优化流程</li>
+                    </ol>
+                  </div>
+                  <div class="scenario-grid">
+                    <div>
+                      <strong>核心痛点</strong>
+                      <p>跨系统流程进度不透明，依赖人工跟踪催办，效率低易遗漏</p>
+                    </div>
+                    <div>
+                      <strong>技术底座</strong>
+                      <p>RPA多系统数据采集 + 智能预警 + 工作流调度</p>
+                    </div>
+                    <div>
+                      <strong>预期收益</strong>
+                      <p>流程平均周期缩短40%，人工催办工作量减少90%</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
